@@ -28,7 +28,7 @@ https://wiki.facepunch.com/gmod/Workshop_Addon_Updating
 
 Drag & Drop
 -----------
-Drag & drop a .gma onto fastgmad to extract it
+Drag & drop a .gma or Garry's Mod legacy .bin onto fastgmad to extract it
 Drag & drop a folder onto fastgmad to convert it to .gma
 
 Creating GMAs
@@ -38,11 +38,17 @@ fastgmad create -folder path/to/folder -out path/to/gma.gma
 fastgmad create -folder path/to/folder
 fastgmad create -folder path/to/folder -stdout
 
-Extracting GMAs
----------------
+Extracting GMAs and legacy .bin archives
+----------------------------------------
 fastgmad extract -file path/to/gma.gma -out path/to/folder
 fastgmad extract -file path/to/gma.gma
+fastgmad extract -file path/to/123456789_legacy.bin -out path/to/folder
+fastgmad extract -file path/to/123456789_legacy.bin
 fastgmad extract -stdin -out path/to/folder
+
+Legacy .bin files from the Garry's Mod Workshop are automatically decompressed
+(LZMA) and the GMA archive inside is extracted.
+No 7-Zip or manual renaming is needed.
 
 Publishing GMAs
 ---------------
